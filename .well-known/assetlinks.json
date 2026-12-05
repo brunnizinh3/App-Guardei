@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.brunnizinh3.twa",
+        "sha256_cert_fingerprints": ["66:8C:F2:4F:87:A0:E9:15:09:AE:54:DB:0B:03:31:54:6A:43:CA:A2:EF:18:4A:76:17:87:1F:E3:D7:A2:D6:D4"]
+      }
+    }]
